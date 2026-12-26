@@ -3,7 +3,7 @@ import Button from "@/components/button";
 function Buttons() {
     return (
         <div className="flex flex-row justify-center mt-6 gap-5">
-            <Button href="https://postershack-api.matthewengineering.com/" new_tab={true}>Visit Postershack</Button>
+            <Button href="https://postershack.matthewengineering.com/" new_tab={true}>Visit Postershack</Button>
             {/* <Button href="https://github.com/matthewengineering/postershack" new_tab={true}>View on GitHub</Button> */}
         </div>
     )
