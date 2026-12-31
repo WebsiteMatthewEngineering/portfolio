@@ -4,7 +4,7 @@ import Button from "@/components/button";
 function Buttons() {
     return (
         <div className="flex flex-row justify-center mt-6 gap-5">
-            <Button href="https://searxng.matthewengineering.com/" className="mx-" new_tab={true}>Visit SearXNG Instance</Button>
+            <p className="text-lg font-semibold text-text">Request access from administrator</p>
         </div>
     )
 }
