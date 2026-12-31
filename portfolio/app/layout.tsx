@@ -3,7 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/header";
 import AdminButton from "@/components/admin-button";
-import HealthSwitch from "@/components/health-switch";
+import HealthBadge from "@/components/health-badge";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -54,8 +54,8 @@ export default function RootLayout({
           <img className="sm:h-8 h-6 mx-auto" src="/footer/footer-email.svg" alt="Email icon" />
           <p className="sm:text-base text-sm text-center">Email</p>
         </a>
-        <div className="absolute right-4 bottom-3 md:bottom-4 flex items-center gap-3 text-sm text-gray-600">
-          <HealthSwitch />
+        <div className="absolute right-4 bottom-2 md:bottom-3 flex items-center gap-3 text-sm text-gray-600">
+          <HealthBadge />
           <AdminButton />
         </div>
       </footer>
