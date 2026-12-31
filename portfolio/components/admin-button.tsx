@@ -31,7 +31,7 @@ export default function AdminButton() {
   }, [pathname]);
 
   return (
-    <a href="/private" rel="nofollow" className="absolute right-4 bottom-3 sm:bottom-4 text-sm text-gray-600 hover:text-black hover:underline">
+    <a href="/private" rel="nofollow" className="hover:text-black hover:underline">
       {name}
     </a>
   );
