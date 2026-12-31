@@ -53,6 +53,12 @@ export default function RootLayout({
           <img className="sm:h-8 h-6 mx-auto" src="/footer/footer-email.svg" alt="Email icon" />
           <p className="sm:text-base text-sm text-center">Email</p>
         </a>
+        <a className="flex flex-col" href="https://healthcheck.matthewengineering.com" target="_blank" rel="noopener noreferrer">
+          <svg className="sm:h-8 h-6 mx-auto" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <path d="M3 12h4l3-8 4 16 3-8h4" />
+          </svg>
+          <p className="sm:text-base text-sm text-center">Health</p>
+        </a>
         <AdminButton />
       </footer>
 
