@@ -2,6 +2,16 @@
 
 import { useState } from 'react';
 
+const HEALTHCHECK = 'https://healthcheck.matthewengineering.com';
+
+function HeartbeatIcon() {
+    return (
+      <svg className="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <path d="M3 12h4l3-8 4 16 3-8h4" />
+      </svg>
+    );
+}
+
 export default function Header() {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
 
@@ -15,6 +25,7 @@ export default function Header() {
             <a className="px-4 h-16 cursor-pointer content-center items-center flex hover:bg-gray-100" href="/#home">Home</a>
             <a className="px-4 h-16 cursor-pointer content-center items-center flex hover:bg-gray-100" href="/#projects">Projects</a>
             <a className="px-4 h-16 cursor-pointer content-center items-center flex hover:bg-gray-100" href="/#skills">Skills</a>
+            <a className="px-4 h-16 cursor-pointer content-center items-center flex hover:bg-gray-100" href={HEALTHCHECK} aria-label="Healthcheck" title="Healthcheck"><HeartbeatIcon /></a>
           </nav>
           
           {/* Hamburger Menu Button */}
@@ -47,11 +58,14 @@ export default function Header() {
               Projects
             </a>
             <a 
-              className="px-4 py-4 cursor-pointer hover:bg-gray-100" 
+              className="px-4 py-4 cursor-pointer hover:bg-gray-100 border-b border-gray-200" 
               href="/#skills"
               onClick={() => setIsMenuOpen(false)}
             >
               Skills
+            </a>
+            <a className="px-4 py-4 cursor-pointer hover:bg-gray-100 flex items-center gap-2" href={HEALTHCHECK}>
+              <HeartbeatIcon /> Healthcheck
             </a>
           </nav>
         )}
